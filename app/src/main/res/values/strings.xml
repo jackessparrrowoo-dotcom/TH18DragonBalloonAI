@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">TH18 Dragon Balloon AI Bot</string>
+    <string name="accessibility_service_label">TH18 AI Companion Observer</string>
+    <string name="accessibility_service_description">Optional read-only companion service that detects when Clash of Clans is in the foreground so the floating strategy HUD can remind you of your plan. It NEVER taps the screen, injects gestures, modifies memory, or automates gameplay.</string>
+    <string name="hud_notification_channel">TH18 Companion HUD</string>
+    <string name="hud_notification_title">TH18 Dragon Balloon AI Active</string>
+    <string name="hud_notification_text">Floating tactical companion ready for manual gameplay.</string>
+</resources>
